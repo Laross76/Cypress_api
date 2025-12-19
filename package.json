@@ -1,0 +1,14 @@
+{
+  "name": "cypross2-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run --record --key 2aaf29b3-3162-4707-a12c-1548b9f472a3"
+  },
+  "author": "Rossikhina Svetlana",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.8.0"
+  }
+}
